@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eef1f7;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 250px 1fr 260px;
+    height: 100vh;
+}
+
+.sidebar {
+    background: #fff;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    border-right: 1px solid #ddd;
+}
+
+.logo {
+    color: #5577ff;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #444;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.menu a.active,
+.menu a:hover {
+    background: #eef3ff;
+    color: #5577ff;
+}
+
+.upgrade-box {
+    margin-top: auto;
+    background: #eef3ff;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.upgrade-box button {
+    margin-top: 10px;
+    padding: 6px 12px;
+    border: none;
+    background: #5577ff;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.main {
+    padding: 30px;
+    overflow-y: auto;
+}
+
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.topbar h1 {
+    font-size: 24px;
+}
+
+.welcome {
+    background: #ffe4e4;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.welcome img {
+    width: 200px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.bottom-grid {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.bottom-grid .large {
+    grid-column: span 2;
+}
+
+.profile {
+    background: #fff;
+    padding: 25px;
+    border-left: 1px solid #ddd;
+}
+
+.profile-box {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.avatar {
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.skills,
+.reminders {
+    margin-bottom: 25px;
+}
+
+.skills ul,
+.reminders ul {
+    margin-top: 10px;
+    list-style: none;
+    line-height: 1.8;
+}
+
+@media (max-width: 1000px) {
+    .layout {
+        grid-template-columns: 200px 1fr;
+    }
+
+    .profile {
+        display: none;
+    }
+}
+
+@media (max-width: 700px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    .stats-grid,
+    .bottom-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 450px) {
+    .stats-grid,
+    .bottom-grid {
+        grid-template-columns: 1fr;
+    }
+}
